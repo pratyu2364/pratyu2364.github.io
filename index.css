@@ -611,3 +611,12 @@ body:not(.user-is-tabbing) a:focus {
         padding: var(--gutter-medium) 0;
     } 
 }
+
+.project-gallery {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,30rem),1fr));gap:3rem}.project-gallery article {padding:2rem;border:1px solid #353542;border-radius:1rem}.project-gallery img {width:100%;aspect-ratio:16/9;object-fit:cover}.project-gallery h3 {margin:1rem 0;font-size:2.5rem}.project-gallery a {text-underline-offset:.3em}
+
+.header { height:auto; min-height:90svh; }
+.header__text { position:relative; top:auto; transform:none; padding:7rem 0; max-width:68rem; text-align:left; }
+.header__text p { font-size:2rem; transform:none; }
+.source-row { border-top:1px solid #353542; padding:1.6rem 0; }
+.source-row p { margin:.5rem 0; }
+#projects .project-gallery { margin-bottom:4rem; }

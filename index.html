@@ -41,7 +41,7 @@
     <div class="row">
       <nav class="nav" role="navigation">
         <ul class="nav__items">
-          <li class="nav__item"><a href="#work" class="nav__link">Projects</a></li>
+          <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
           <!--<li class="nav__item"><a href="#clients" class="nav__link">Clients</a></li>-->
           <li class="nav__item">
             <a href="#about" class="nav__link">About</a>
@@ -59,8 +59,8 @@
           <span>Pratyush Upadhyay</span>
         </h1>
         <!-- Put a small paragraph about yourself -->
-        <p>3rd year undergraduate studying at IIITB</p>
-        <a href="#contact" class="btn btn--pink">Get in touch</a>
+        <p>Hi, I’m Pratyush. I like figuring out what happens when a system outgrows its original design. At Meesho, I moved the cataloguing service to a new Elasticsearch cluster without downtime and cut its monthly infrastructure cost nearly in half. These days I use AI agents to build, test, and review software faster, and I own what ships. Outside of tech, I read about neuroscience, philosophy, metaphysics, and astronomy. I play chess and competitive badminton, and race weekends usually revolve around F1.</p>
+        <a href="#work" class="btn btn--pink">Explore my work</a> <a class="btn" href="https://pratyu2364-prime.github.io/resume.pdf">Résumé</a>
       </div>
     </div>
   </header>
@@ -69,132 +69,26 @@
 
     <!-- ***** Work ***** -->
 
-    <section class="work" id="work">
+    <section class="work" id="work"><div class="row"><h2>Selected work</h2>
+      <h3>Moving the cataloguing service without downtime</h3><p>Dual writes and Kafka replay kept the Elasticsearch index in sync. Monthly infrastructure costs fell from $5,087 to $2,600.</p>
+      <div class="project-gallery"><article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/chashma-ghar-preview.jpg" alt="Chashma Ghar screenshot"><h3>Billing software for optical shops</h3><p>I built self-hosted billing software for optical shop owners. The public prototype lets you explore the shop workflow.</p><a href="https://pratyu2364-prime.github.io/chashma-ghar-preview/">Explore the prototype</a> · <a href="https://github.com/pratyu2364-prime/chashma-ghar-preview">Source ↗</a></article>
+<article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/the-stacks.jpg" alt="The Stacks screenshot"><h3>A reading tracker you can walk through</h3><p>Track your reading and build a personal library you can walk through in 3D.</p><a href="https://pratyu2364-prime.github.io/the-stacks/">Open The Stacks</a> · <a href="https://github.com/pratyu2364-prime/the-stacks">Source ↗</a></article></div></div></section>
+    <section aria-labelledby="why-i-build">
       <div class="row">
-        <h2>My Projects</h2>
-        <div class="work__boxes">
-
-          <!-- Each div with the work__box class is a project. -->
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Server-Client Quiz </h3>
-              <p>
-                Server-Client based Interactive Quiz based on Socket Programming   
-              </p>
-              <ul class="work__list">
-                <li>Python</li>
-                <li>Socket Programming</li>
-                <li>JavaScript</li>
-                <!--<li>Parcel</li>-->
-              </ul>
-
-             <!--- <div class="work__links">
-                <a href="https://nisar.surge.sh" target="_blank" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>-->
-                <a href="https://github.com/pratyu2364/server_client_quiz" title="View Source Code" target="_blank">
-                  <img src="./images/github.svg" class="work__code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-           <!-- <div class="work__image-box">
-              <img src="./images/project-1.png" class="work__image" alt="Project 1" />
-            </div>-->
-          </div>
-        <br>
-        <br>
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Bill spliting Website</h3>
-              <p>
-                This Site adds on the bills of you and your friends and calculates the amount that you owe to yours friends and vice versa.
-              </p>
-              <ul class="work__list">
-                <li>Flask</li>
-                <li>FlaskSQL Alchemy</li>
-                <li>Python</li>
-                <!--<li>MongoDB</li>-->
-              </ul>
-
-              <div class="work__links">
-               <!--- <a href="#" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>-->
-                <a href="https://github.com/pratyu2364/Splitwisely">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-          </div>
-            <!--<div class="work__image-box">
-              <img src="./images/project-2.png" class="work__image" alt="Project 1" />
-            </div>-->
-         
-
-          <div class="work__box">
-            <div class="work__text">
-              <h3>Block Dodging Game</h3>
-              <p>
-                A  3D block dodging game, where a player tries dodges as many block as possible.
-              </p>
-              <ul class="work__list">
-                <li>Unity Game Engine</li>
-                <li>C#</li>
-                <!--<li>Node</li>-->
-                <!--<li>MongoDB</li>-->
-              </ul>
-
-              <div class="work__links">
-             <!-- <a href="#" class="link__text">
-                  Visit Site <span>&rarr;</span>
-                </a>-->  
-                <a href="https://github.com/pratyu2364/ObstacleDodgingGame">
-                  <img src="./images/github.svg" class="work__code" title="View Source Code" alt="GitHub">
-                </a>
-              </div>
-            </div>
-            <!--<div class="work__image-box">
-              <img src="./images/project-3.png" class="work__image" alt="Project 3" />
-            </div>-->
-          </div>
-        </div>
+        <h2 id="why-i-build">Why I build</h2>
+        <p style="max-width: 65ch">I’ve always had more ideas than time to try them. With AI, it’s easier to turn something I’ve been picturing into something I can actually use. It’s changed how I learn, too. Whether I’m trying to make sense of a new breakthrough or digging into a niche subject that deserves more attention, I find myself asking one more question than I used to.</p>
       </div>
     </section>
-
-    <!-- ***** Clients ***** -->
-
-   <!-- <section class="client" id="clients">
-      <div class="row">
-        <h2>Clients</h2>
-        <div class="client__logos">
-           Add logos of the clients or companies you'have worked with. 
-          <img src="./images/ronjones.png" class="client__logo" alt="Company 2" />
-          <img src="./images/goldengrid.png" class="client__logo" alt="Company 3" />
-          <img src="./images/bullseye.png" class="client__logo" alt="Company 1" />
-          <img src="./images/mighty-furnitures.png" class="client__logo" alt="Company 1" />
-          <img src="./images/fastlane.png" class="client__logo" alt="Company 3" />
-          <img src="./images/chippy.png" class="client__logo" alt="Company 1" />
-        </div>
-      </div>
-    </section>
-
-     ***** About ***** -->
 
     <section class="about" id="about">
       <div class="row">
-        <h2>About Me</h2>
+        <h2>About me</h2>
         <div class="about__content">
           <div class="about__text">
             <!-- Replace the below paragraph with info about yourself -->
-            <p>
-              Hi, currently I am currently in 3rd year of my Integrated M.tech Program at IIIT Bangalore. I am familier with  C, C#, Python, Java and proficient
-              in C++. I have good Command over Subjects like Computer Networks, Data Structure and Algorithms, Computer Architecture. I was quite
-              intrigued by paradigms of DeepLearning and so explored that too. Did a bit of game development on Unity but that didn't workout well for me. My 
-              hobbies include playing Chess, Cricket, watching Sci-Fi Movies. 
-            </p>
+            <p>I worked on backend systems at Meesho from July 2024 to August 2026, following a six-month internship.</p>
             <!-- Provide a link to your resume -->
-            <a href="#" class="btn">My Resume</a>
+            <a href="https://pratyu2364-prime.github.io/resume.pdf" class="btn">My Resume</a>
           </div>
 
           <div class="about__photo-container">
@@ -204,6 +98,23 @@
         </div>
       </div>
     </section>
+<section id="projects"><div class="row"><h2>Project collection</h2><h3>Playable games</h3><div class="project-gallery"><article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/race.jpg" alt="Himalayan Run screenshot"><h3>Himalayan Run</h3><p>Race from Manali toward Rohtang. Slipstream behind rivals, hit boost pads and chase your best time on a mountain road.</p><a href="https://pratyu2364-prime.github.io/race/">Play game</a> · <a href="https://github.com/pratyu2364-prime/race">Source ↗</a></article>
+<article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/feathercourt.jpg" alt="Feathercourt screenshot"><h3>Feathercourt</h3><p>Place badminton shots with movement-linked aiming and test your timing against three AI levels.</p><a href="https://pratyu2364-prime.github.io/feathercourt/">Play game</a> · <a href="https://github.com/pratyu2364-prime/feathercourt">Source ↗</a></article>
+<article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/rally-table-tennis.jpg" alt="Rally Table Tennis screenshot"><h3>Rally Table Tennis</h3><p>Control pace and spin with your stroke in a single-player 3D table tennis match.</p><a href="https://pratyu2364-prime.github.io/rally-table-tennis/">Play game</a> · <a href="https://github.com/pratyu2364-prime/rally-table-tennis">Source ↗</a></article>
+<article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/my_gta.png" alt="Gully Run screenshot"><h3>Gully Run</h3><p>Explore an open-world driving sandbox built with JavaScript and Canvas.</p><a href="https://pratyu2364-prime.github.io/my_gta/">Play game</a> · <a href="https://github.com/pratyu2364-prime/my_gta">Source ↗</a></article>
+<article><img loading="lazy" src="https://pratyu2364-prime.github.io/screenshots/pixel-dweller.png" alt="Pixel Dweller screenshot"><h3>Pixel Dweller</h3><p>Tend a little pixel world at your own pace in this browser-based Godot life sim.</p><a href="https://pratyu2364-prime.github.io/pixel-dweller/">Play game</a> · <a href="https://github.com/pratyu2364-prime/pixel-dweller">Source ↗</a></article></div><h3>Engineering projects</h3>
+<article class="source-row"><h4>Job Hunt</h4><p>Manage a job search from the terminal with Claude Code workflows for researching roles and preparing applications.</p><a href="https://pratyu2364-prime.github.io/screenshots/job-hunt.jpg">Preview</a> · <a href="https://github.com/pratyu2364-prime/job-hunt">Source ↗</a></article>
+<article class="source-row"><h4>Dynamic Ingestor</h4><p>Turn HTML tables into PostgreSQL records through a Go ingestion pipeline backed by Kafka.</p><a href="https://pratyu2364-prime.github.io/screenshots/Dynamic-Ingestor.jpg">Preview</a> · <a href="https://github.com/pratyu2364/Dynamic-Ingestor">Source ↗</a></article>
+<article class="source-row"><h4>AlgoCurostic</h4><p>Collect problems from LeetCode and Codeforces, enrich their metadata and search the collection for practice.</p><a href="https://pratyu2364-prime.github.io/screenshots/AlgoCurostic.jpg">Preview</a> · <a href="https://github.com/pratyu2364/AlgoCurostic">Source ↗</a></article>
+<article class="source-row"><h4>Flight Booking System</h4><p>A flight booking frontend and backend with Docker Compose and Kubernetes deployment configurations.</p><a href="https://pratyu2364-prime.github.io/screenshots/Flight-Booking-System.jpg">Preview</a> · <a href="https://github.com/pratyu2364/Flight-Booking-System">Source ↗</a></article>
+<article class="source-row"><h4>Healthcare Consent Manager</h4><p>Coordinate patients, hospitals and consent records across Spring services with service discovery.</p><a href="https://pratyu2364-prime.github.io/screenshots/Healthcare-Consent-Management-System.jpg">Preview</a> · <a href="https://github.com/pratyu2364/Healthcare-Consent-Management-System">Source ↗</a></article>
+<article class="source-row"><h4>Satellite Vegetation &amp; Water Indices</h4><p>Calculate vegetation and water indices from multispectral DynamicEarthNet satellite imagery.</p><a href="https://pratyu2364-prime.github.io/screenshots/NDVI-and-MNDWI-for-GeoSpatialData.jpg">Preview</a> · <a href="https://github.com/pratyu2364/NDVI-and-MNDWI-for-GeoSpatialData">Source ↗</a></article>
+<article class="source-row"><h4>Splitwisely</h4><p>A web app for recording shared bills and splitting expenses between participants.</p><a href="https://pratyu2364-prime.github.io/screenshots/Splitwisely.jpg">Preview</a> · <a href="https://github.com/pratyu2364/Splitwisely">Source ↗</a></article>
+<article class="source-row"><h4>Server–Client Quiz</h4><p>Three clients compete to buzz in and answer timed questions sent by a Python server.</p><a href="https://pratyu2364-prime.github.io/screenshots/server_client_quiz.jpg">Preview</a> · <a href="https://github.com/pratyu2364/server_client_quiz">Source ↗</a></article>
+<article class="source-row"><h4>Obstacle Dodging Game</h4><p>A Unity game built around steering clear of obstacles.</p><a href="https://pratyu2364-prime.github.io/screenshots/ObstacleDodgingGame.jpg">Preview</a> · <a href="https://github.com/pratyu2364/ObstacleDodgingGame">Source ↗</a></article>
+<article class="source-row"><h4>PPM Image Modifier</h4><p>A C++ image-processing exercise using plain-text PPM images, including a star field and a blackbuck.</p><a href="https://pratyu2364-prime.github.io/screenshots/cpp_ppm_modifier.jpg">Preview</a> · <a href="https://github.com/pratyu2364/cpp_ppm_modifier">Source ↗</a></article>
+<article class="source-row"><h4>Test Evaluation System</h4><p>A test evaluation project organized into a CRUD application and a set of microservices.</p><a href="https://pratyu2364-prime.github.io/screenshots/-Test-Evaluation-System.jpg">Preview</a> · <a href="https://github.com/pratyu2364/-Test-Evaluation-System">Source ↗</a></article>
+<article class="source-row"><h4>Data Structures in C</h4><p>Implementations of linked lists, sorting, hashing and cycle detection for studying algorithms in C.</p><a href="https://pratyu2364-prime.github.io/screenshots/ds_algo.jpg">Preview</a> · <a href="https://github.com/pratyu2364/ds_algo">Source ↗</a></article></div></section>
   </main>
 
   <!-- ***** Contact ***** -->
